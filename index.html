@@ -1,0 +1,1182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emre Aydemir — iOS Developer & Creative Technologist</title>
+    <meta
+      name="description"
+      content="Building digital experiences with code & precision. Portfolio of Emre Aydemir — iOS Developer, Creative Technologist, and University Student."
+    />
+    <meta
+      name="keywords"
+      content="iOS Developer, Swift, SwiftUI, Portfolio, Creative Technologist"
+    />
+    <meta name="author" content="Emre Aydemir" />
+    <meta
+      property="og:title"
+      content="Emre Aydemir — iOS Developer & Creative Technologist"
+    />
+    <meta
+      property="og:description"
+      content="Building digital experiences with code & precision."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar">
+      <nav class="container section-padding navbar-inner">
+        <a href="#" class="nav-logo">EA<span>.</span></a>
+
+        <div class="nav-links">
+          <a href="#projects">Work</a>
+          <a href="#stack">Stack</a>
+          <a href="#about">About</a>
+          <a href="#certificates">Certificate</a>
+          <a href="#contact" class="nav-cta">Get in Touch</a>
+        </div>
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+          </svg>
+        </button>
+      </nav>
+
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="#projects">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#about">About</a>
+        <a href="#certificates">Certificate</a>
+        <a href="#contact" class="mobile-cta">Get in Touch</a>
+      </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="hero-mesh"></div>
+      <div class="glow-orb glow-orb-1"></div>
+      <div class="glow-orb glow-orb-2"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-content section-padding">
+        <div class="hero-badge reveal">
+          <span class="hero-badge-dot"></span>
+          <span class="hero-badge-text">Available for projects</span>
+        </div>
+
+        <h1 class="text-gradient reveal reveal-delay-1">
+          Building digital<br />
+          experiences with<br />
+          code &amp; precision.
+        </h1>
+
+        <p class="hero-sub reveal reveal-delay-2">
+          <strong>iOS Developer</strong> &amp;
+          <strong>Creative Technologist</strong><br />
+          crafting polished apps and immersive experiences.
+        </p>
+
+        <div class="hero-ctas reveal reveal-delay-3">
+          <a href="#projects" class="btn-primary">
+            View Work
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="12" y1="5" x2="12" y2="19" />
+              <polyline points="19 12 12 19 5 12" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            Contact Me
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+              />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-fade"></div>
+    </section>
+
+    <!-- ========== TECH STACK ========== -->
+    <section id="stack" class="section">
+      <div class="container section-padding">
+        <div class="reveal">
+          <p class="section-label">Technologies</p>
+          <h2 class="section-title text-gradient">Tech Stack</h2>
+          <p class="section-desc">
+            The tools and technologies I use to bring ideas to life — from
+            native iOS apps to full-stack web experiences.
+          </p>
+        </div>
+
+        <div class="tech-grid" style="margin-top: 3rem">
+          <!-- Swift -->
+          <div class="tech-item reveal reveal-delay-1" style="--glow: #f05138">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(240, 81, 56, 0.12),
+                  rgba(240, 81, 56, 0.03)
+                );
+                color: #f05138;
+              "
+            >
+              <img src="swiftLogo.png" alt="Swift" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Swift</span>
+            <style>
+              .tech-item[style*="--glow: #F05138"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(240, 81, 56, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- SwiftUI -->
+          <div class="tech-item reveal reveal-delay-1" style="--glow: #007aff">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(0, 122, 255, 0.12),
+                  rgba(0, 122, 255, 0.03)
+                );
+                color: #007aff;
+              "
+            >
+              <img src="swiftUI.png" alt="SwiftUI" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">SwiftUI</span>
+            <style>
+              .tech-item[style*="--glow: #007AFF"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(0, 122, 255, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Godot -->
+          <div class="tech-item reveal reveal-delay-2" style="--glow: #478cbf">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(71, 140, 191, 0.12),
+                  rgba(71, 140, 191, 0.03)
+                );
+                color: #478cbf;
+              "
+            >
+              <img src="godot.png" alt="Godot" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Godot</span>
+            <style>
+              .tech-item[style*="--glow: #478CBF"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(71, 140, 191, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Xcode -->
+          <div class="tech-item reveal reveal-delay-2" style="--glow: #147efb">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(20, 126, 251, 0.12),
+                  rgba(20, 126, 251, 0.03)
+                );
+                color: #147efb;
+              "
+            >
+              <img src="xcode.png" alt="Xcode" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Xcode</span>
+            <style>
+              .tech-item[style*="--glow: #147EFB"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(20, 126, 251, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- C# -->
+          <div class="tech-item reveal reveal-delay-3" style="--glow: #68217a">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(104, 33, 122, 0.12),
+                  rgba(104, 33, 122, 0.03)
+                );
+                color: #68217a;
+              "
+            >
+              <img src="csharp.png" alt="C#" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">C#</span>
+            <style>
+              .tech-item[style*="--glow: #68217a"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(104, 33, 122, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- React -->
+          <div class="tech-item reveal reveal-delay-3" style="--glow: #61dafb">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(97, 218, 251, 0.12),
+                  rgba(97, 218, 251, 0.03)
+                );
+                color: #61dafb;
+              "
+            >
+              <img src="react.png" alt="React" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">React</span>
+            <style>
+              .tech-item[style*="--glow: #61DAFB"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(97, 218, 251, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Firebase -->
+          <div class="tech-item reveal reveal-delay-4" style="--glow: #ffca28">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(255, 202, 40, 0.12),
+                  rgba(255, 202, 40, 0.03)
+                );
+                color: #ffca28;
+              "
+            >
+              <img src="firebase.png" alt="Firebase" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Firebase</span>
+            <style>
+              .tech-item[style*="--glow: #FFCA28"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(255, 202, 40, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Git -->
+          <div class="tech-item reveal reveal-delay-4" style="--glow: #f05032">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(240, 80, 50, 0.12),
+                  rgba(240, 80, 50, 0.03)
+                );
+                color: #f05032;
+              "
+            >
+              <img src="git.png" alt="Git" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Git</span>
+            <style>
+              .tech-item[style*="--glow: #F05032"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(240, 80, 50, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Python -->
+          <div class="tech-item reveal reveal-delay-5" style="--glow: #3776ab">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(55, 118, 171, 0.12),
+                  rgba(55, 118, 171, 0.03)
+                );
+                color: #3776ab;
+              "
+            >
+              <img src="python.png" alt="Python" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Python</span>
+            <style>
+              .tech-item[style*="--glow: #3776AB"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(55, 118, 171, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Figma -->
+          <div class="tech-item reveal reveal-delay-5" style="--glow: #f24e1e">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(242, 78, 30, 0.12),
+                  rgba(242, 78, 30, 0.03)
+                );
+                color: #f24e1e;
+              "
+            >
+              <img src="figma.png" alt="Figma" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Figma</span>
+            <style>
+              .tech-item[style*="--glow: #F24E1E"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(242, 78, 30, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- Unity -->
+          <div class="tech-item reveal reveal-delay-5" style="--glow: #ffffff">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(255, 255, 255, 0.12),
+                  rgba(255, 255, 255, 0.03)
+                );
+                color: #ffffff;
+              "
+            >
+              <img src="unity.png" alt="Unity" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">Unity</span>
+            <style>
+              .tech-item[style*="--glow: #ffffff"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(255, 255, 255, 0.04) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+          <!-- JavaScript -->
+          <div class="tech-item reveal reveal-delay-5" style="--glow: #f7df1e">
+            <div
+              class="tech-icon"
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(247, 223, 30, 0.12),
+                  rgba(247, 223, 30, 0.03)
+                );
+                color: #f7df1e;
+              "
+            >
+              <img src="javaScript.png" alt="JavaScript" style="width: 32px; height: 32px; object-fit: contain;" />
+            </div>
+            <span class="tech-name">JavaScript</span>
+            <style>
+              .tech-item[style*="--glow: #F7DF1E"]::before {
+                background: radial-gradient(
+                  circle,
+                  rgba(247, 223, 30, 0.06) 0%,
+                  transparent 70%
+                );
+              }
+            </style>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <sectioşi id="projects" class="section">
+      <div class="container section-padding">
+        <div class="reveal">
+          <p class="section-label">Portfolio</p>
+          <h2 class="section-title text-gradient">Selected Work</h2>
+          <p class="section-desc">
+            A curated collection of projects spanning iOS development, web apps,
+            and creative experiments.
+          </p>
+        </div>
+
+        <div class="bento-grid" style="margin-top: 3rem">
+          <!-- YKS Dostum -->
+          <div class="glass-card bento-card reveal">
+            <div class="card-glow" style="background: #3b82f6"></div>
+            <div style="position: relative; z-index: 1">
+              <div class="card-header">
+                <div class="card-type-icon" style="background: transparent; padding: 0;">
+                  <img src="yksDostum.png" alt="YKS Dostum" style="width: 40px; height: 40px; border-radius: 10px;" />
+                </div>
+                <div class="card-links"></div>
+              </div>
+              <h3 class="card-title">YKS Dostum</h3>
+              <p class="card-desc">
+                A comprehensive exam preparation tool for the Turkish university entrance exam (YKS). Helps students track their study progress, manage schedules, and stay motivated throughout their preparation journey.
+              </p>
+              <div class="app-stats">
+                <div class="app-rating">
+                  <div class="stars">
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star half" viewBox="0 0 20 20">
+                      <defs><linearGradient id="half1"><stop offset="50%" stop-color="#F59E0B"/><stop offset="50%" stop-color="#3f3f46"/></linearGradient></defs>
+                      <path fill="url(#half1)" d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/>
+                    </svg>
+                  </div>
+                  <span class="rating-text">4.5</span>
+                </div>
+                <div class="app-downloads">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>4,500+ downloads</span>
+                </div>
+              </div>
+              <a href="https://apps.apple.com/tr/app/yks-dostum/id6755319810" target="_blank" rel="noopener noreferrer" class="appstore-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" width="14" height="14"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                Available on App Store
+              </a>
+            </div>
+            <div class="card-tags" style="position: relative; z-index: 1">
+              <span class="card-tag">Swift</span>
+              <span class="card-tag">UIKit</span>
+              <span class="card-tag">CoreData</span>
+            </div>
+          </div>
+
+          <!-- Sudoku - Smart Puzzle Game -->
+          <div class="glass-card bento-card reveal reveal-delay-1">
+            <div class="card-glow" style="background: #10b981"></div>
+            <div style="position: relative; z-index: 1">
+              <div class="card-header">
+                <div class="card-type-icon" style="background: transparent; padding: 0;">
+                  <img src="sudoku.png" alt="Sudoku" style="width: 40px; height: 40px; border-radius: 10px;" />
+                </div>
+                <div class="card-links"></div>
+              </div>
+              <h3 class="card-title">Sudoku - Smart Puzzle Game</h3>
+              <p class="card-desc">
+                A classic Sudoku game for iOS with a clean, logic-based user experience and smooth gameplay mechanics. Features multiple difficulty levels and an intuitive interface.
+              </p>
+              <div class="app-stats">
+                <div class="app-rating">
+                  <div class="stars">
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                  </div>
+                  <span class="rating-text">5.0</span>
+                </div>
+                <div class="app-downloads">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>1,200+ downloads</span>
+                </div>
+              </div>
+              <a href="https://apps.apple.com/tr/app/sudoku-smart-puzzle-game/id6749671642" target="_blank" rel="noopener noreferrer" class="appstore-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" width="14" height="14"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                Available on App Store
+              </a>
+            </div>
+            <div class="card-tags" style="position: relative; z-index: 1">
+              <span class="card-tag">Swift</span>
+              <span class="card-tag">UIKit</span>
+            </div>
+          </div>
+
+          <!-- Block Blast Neon -->
+          <div class="glass-card bento-card reveal reveal-delay-2">
+            <div class="card-glow" style="background: #8b5cf6"></div>
+            <div style="position: relative; z-index: 1">
+              <div class="card-header">
+                <div class="card-type-icon" style="background: transparent; padding: 0;">
+                  <img src="blockBlast.png" alt="Block Blast Neon" style="width: 40px; height: 40px; border-radius: 10px;" />
+                </div>
+                <div class="card-links"></div>
+              </div>
+              <h3 class="card-title">Block Blast Neon</h3>
+              <p class="card-desc">
+                A neon-themed block puzzle game for iOS with stunning visual effects, haptic feedback, and addictive gameplay mechanics. Features lifetime premium with StoreKit integration.
+              </p>
+              <div class="app-stats">
+                <div class="app-rating">
+                  <div class="stars">
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star filled" viewBox="0 0 20 20"><path d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/></svg>
+                    <svg class="star half" viewBox="0 0 20 20">
+                      <defs><linearGradient id="half3"><stop offset="50%" stop-color="#F59E0B"/><stop offset="50%" stop-color="#3f3f46"/></linearGradient></defs>
+                      <path fill="url(#half3)" d="M10 1l2.39 6.16H19l-5.3 4.07L15.92 18 10 13.77 4.08 18l2.22-6.77L1 7.16h6.61z"/>
+                    </svg>
+                  </div>
+                  <span class="rating-text">4.5</span>
+                </div>
+                <div class="app-downloads">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>1,500+ downloads</span>
+                </div>
+              </div>
+              <a href="https://apps.apple.com/tr/app/block-blast-neon/id6758782157" target="_blank" rel="noopener noreferrer" class="appstore-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" width="14" height="14"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                Available on App Store
+              </a>
+            </div>
+            <div class="card-tags" style="position: relative; z-index: 1">
+              <span class="card-tag">Swift</span>
+              <span class="card-tag">SpriteKit</span>
+              <span class="card-tag">StoreKit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="container section-padding">
+        <div class="about-grid">
+          <!-- Left: Bio -->
+          <div class="reveal">
+            <p class="section-label">About</p>
+            <h2 class="section-title text-gradient" style="margin-bottom: 2rem">
+              A bit about me
+            </h2>
+
+            <div class="about-text">
+              <p>
+                I'm a <strong>university student</strong> and
+                <strong>self-taught developer</strong> with a passion for
+                creating polished, user-centric digital experiences.
+              </p>
+              <p>
+                My primary focus is <strong>iOS development</strong> with Swift
+                &amp; SwiftUI, but I love exploring the intersection of
+                <strong>technology, design, and creativity</strong>.
+              </p>
+              <p>
+                When I'm not coding, you'll find me experimenting with game
+                development in Godot, designing interfaces, or learning
+                something new. I believe in
+                <strong>shipping fast, iterating often</strong>, and sweating
+                the small details.
+              </p>
+            </div>
+
+            <div class="stats-strip">
+              <div class="stat-box">
+                <div class="stat-value">3+</div>
+                <div class="stat-label">Apps Built</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value">4+</div>
+                <div class="stat-label">Years Coding</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value">∞</div>
+                <div class="stat-label">Curiosity</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Timeline -->
+          <div class="reveal reveal-delay-2">
+            <p class="section-label">Journey</p>
+            <h3
+              class="section-title text-gradient"
+              style="font-size: 1.5rem; margin-bottom: 2.5rem"
+            >
+              Milestones
+            </h3>
+
+            <div class="timeline">
+              <!-- 2021 -->
+              <div class="timeline-item reveal">
+                <div
+                  class="timeline-dot"
+                  style="box-shadow: 0 0 20px rgba(59, 130, 246, 0.08)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#3B82F6"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </div>
+                <span class="timeline-year" style="color: #3b82f6">2021</span>
+                <h4 class="timeline-title">Started Coding Journey</h4>
+                <p class="timeline-desc">
+                  Discovered programming through Python and fell in love with
+                  building things.
+                </p>
+              </div>
+              <!-- 2022 -->
+              <div class="timeline-item reveal reveal-delay-1">
+                <div
+                  class="timeline-dot"
+                  style="box-shadow: 0 0 20px rgba(139, 92, 246, 0.08)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#8B5CF6"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                    <path d="M22 10v6" />
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                  </svg>
+                </div>
+                <span class="timeline-year" style="color: #8b5cf6">2022</span>
+                <h4 class="timeline-title">University Begins</h4>
+                <p class="timeline-desc">
+                  Enrolled at Ankara University, marking a major milestone in my coding journey by merging academic knowledge with hands-on development.
+                </p>
+              </div>
+              <!-- 2025 -->
+              <div class="timeline-item reveal reveal-delay-2">
+                <div
+                  class="timeline-dot"
+                  style="box-shadow: 0 0 20px rgba(236, 72, 153, 0.08)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#EC4899"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                  </svg>
+                </div>
+                <span class="timeline-year" style="color: #ec4899">2025</span>
+                <h4 class="timeline-title">First iOS App Published</h4>
+                <p class="timeline-desc">
+                 Developed a classic Sudoku game for iOS, leveraging Swift and UIKit to deliver a clean, logic-based user experience with smooth gameplay mechanics.
+                </p>
+              </div>
+              <!-- 2025 -->
+              <div class="timeline-item reveal reveal-delay-3">
+                <div
+                  class="timeline-dot"
+                  style="box-shadow: 0 0 20px rgba(245, 158, 11, 0.08)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#F59E0B"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                  </svg>
+                </div>
+                <span class="timeline-year" style="color: #f59e0b">2025</span>
+                <h4 class="timeline-title">Second iOS App Published</h4>
+                <p class="timeline-desc">
+                  Launched "YKS Dostum," a specialized exam preparation tool for the Turkish university entrance exam, developed using Swift and UIKit to help students track their progress.
+                </p>
+              </div>
+              <!-- 2026 -->
+              <div class="timeline-item reveal reveal-delay-4">
+                <div
+                  class="timeline-dot"
+                  style="box-shadow: 0 0 20px rgba(16, 185, 129, 0.08)"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#10B981"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                  </svg>
+                </div>
+                <span class="timeline-year" style="color: #10b981">2026</span>
+                <h4 class="timeline-title">Third iOS App Published</h4>
+                <p class="timeline-desc">
+                  Published my third iOS app, Block Blast Neon; developed with SpriteKit and StoreKit to create a seamless puzzle experience and integrated lifetime premium features.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATES ========== -->
+    <section id="certificates" class="section">
+      <div class="container section-padding">
+        <div class="reveal">
+          <p class="section-label">Achievements</p>
+          <h2 class="section-title text-gradient">Certificates</h2>
+          <p class="section-desc">
+            Professional certifications and milestones in my development journey.
+          </p>
+        </div>
+
+        <div class="bento-grid" style="margin-top: 3rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+          <!-- Certificate 1 -->
+          <div class="glass-card bento-card reveal reveal-delay-1">
+            <div class="card-glow" style="background: #3b82f6"></div>
+            <div style="position: relative; z-index: 1">
+              <div class="card-header">
+                <div
+                  class="card-type-icon"
+                  style="
+                    background: linear-gradient(
+                      135deg,
+                      rgba(59, 130, 246, 0.12),
+                      rgba(59, 130, 246, 0.03)
+                    );
+                  "
+                >
+                   <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#3B82F6"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                    <path d="M4 22h16" />
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                  </svg>
+                </div>
+              </div>
+              <a href="https://coursera.org/share/08065aa7139b9f0be0907bde03d17617" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                <h3 class="card-title" style="transition: color 0.3s ease;">Introduction to iOS Mobile Application
+Development</h3>
+              </a>
+              <p class="card-desc">
+                Acquired a solid foundation in iOS mobile application development, covering the Apple ecosystem, app lifecycle, and essential development principles as certified by Meta.
+              </p>
+              <p class="card-date" style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-secondary);">Issued: 2026</p>
+              <a href="https://coursera.org/share/08065aa7139b9f0be0907bde03d17617" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate <span style="font-size: 0.75rem;">↗</span></a>
+            </div>
+          </div>
+
+          <!-- Certificate 2 -->
+          <div class="glass-card bento-card reveal reveal-delay-2">
+            <div class="card-glow" style="background: #10b981"></div>
+            <div style="position: relative; z-index: 1">
+              <div class="card-header">
+                <div
+                  class="card-type-icon"
+                  style="
+                    background: linear-gradient(
+                      135deg,
+                      rgba(16, 185, 129, 0.12),
+                      rgba(16, 185, 129, 0.03)
+                    );
+                  "
+                >
+                   <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#10B981"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                    <path d="M4 22h16" />
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                  </svg>
+                </div>
+              </div>
+              <a href="https://www.udemy.com/certificate/UC-daa44814-7baa-46f6-8b71-afc184b702d3/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                <h3 class="card-title" style="transition: color 0.3s ease;">iOS & Swift - The Complete iOS App Development Bootcamp</h3>
+              </a>
+              <p class="card-desc">
+                Built a comprehensive portfolio of 15 real-world applications, mastering Xcode, SwiftUI, UIKit, and advanced frameworks like ARKit and CoreML.
+              </p>
+              <p class="card-date" style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-secondary);">Issued: 2024</p>
+              <a href="https://www.udemy.com/certificate/UC-daa44814-7baa-46f6-8b71-afc184b702d3/" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate <span style="font-size: 0.75rem;">↗</span></a>
+            </div>
+          </div>
+
+          <!-- Certificate 3 -->
+          <div class="glass-card bento-card reveal reveal-delay-3">
+            <div class="card-glow" style="background: #f59e0b"></div>
+            <div style="position: relative; z-index: 1">
+              <div class="card-header">
+                <div
+                  class="card-type-icon"
+                  style="
+                    background: linear-gradient(
+                      135deg,
+                      rgba(245, 158, 11, 0.12),
+                      rgba(245, 158, 11, 0.03)
+                    );
+                  "
+                >
+                   <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#F59E0B"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                    <path d="M4 22h16" />
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                  </svg>
+                </div>
+              </div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/ZSSA4MQE9IJR" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: inherit;">
+                <h3 class="card-title" style="transition: color 0.3s ease;">C# Programming Fundamentals and Development Environment</h3>
+              </a>
+              <p class="card-desc">
+                Gained a strong foundation in C# programming concepts and the development environment, covering core language features, object-oriented principles, and practical application development.
+              </p>
+              <p class="card-date" style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-secondary);">Issued: 2026</p>
+              <a href="https://www.coursera.org/account/accomplishments/verify/ZSSA4MQE9IJR" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate <span style="font-size: 0.75rem;">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container section-padding">
+        <div class="contact-center">
+          <div class="reveal">
+            <p class="section-label">Contact</p>
+            <h2 class="section-title text-gradient" style="margin-bottom: 1rem">
+              Let's work together
+            </h2>
+            <p
+              class="section-desc"
+              style="max-width: 420px; margin: 0 auto 3rem"
+            >
+              Have a project in mind or just want to chat? I'm always open to
+              new opportunities and interesting conversations.
+            </p>
+          </div>
+
+          <div class="social-grid reveal reveal-delay-1">
+            <!-- Email -->
+            <a href="mailto:emreaydemir480@icloud.com" class="glass-card social-card">
+              <div class="social-icon-box">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <div class="social-info">
+                <div class="social-label">Email</div>
+                <div class="social-desc">emreaydemir480@icloud.com</div>
+              </div>
+              <div class="social-arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/emre-aydemir-4a8415298/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card social-card"
+            >
+              <div class="social-icon-box">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+              <div class="social-info">
+                <div class="social-label">LinkedIn</div>
+                <div class="social-desc">Connect professionally</div>
+              </div>
+              <div class="social-arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </div>
+            </a>
+
+            <!-- Instagram -->
+            <a
+              href="https://www.instagram.com/llaidd_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card social-card"
+            >
+              <div class="social-icon-box">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </div>
+              <div class="social-info">
+                <div class="social-label">Instagram</div>
+                <div class="social-desc">@llaidd_</div>
+              </div>
+              <div class="social-arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </div>
+            </a>
+
+            <!-- GitHub -->
+            <a
+              href="https://github.com/alegborisovic"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card social-card"
+            >
+              <div class="social-icon-box">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  />
+                </svg>
+              </div>
+              <div class="social-info">
+                <div class="social-label">GitHub</div>
+                <div class="social-desc">View my code</div>
+              </div>
+              <div class="social-arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </div>
+            </a>
+          </div>
+
+          <div class="email-cta reveal reveal-delay-2">
+            <a href="mailto:emreaydemir480@icloud.com" class="btn-primary">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Send me an email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="container section-padding footer-inner">
+        <p class="footer-text">
+          © <span id="year">2026</span> Emre Aydemir. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  <script>document.addEventListener('contextmenu', function(e) { e.preventDefault(); });</script>
+  </body>
+</html>
